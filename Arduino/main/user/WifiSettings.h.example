@@ -1,0 +1,13 @@
+#pragma once
+
+// WiFi credentials for the Arduino Uno R4 WiFi.
+//
+// Copy this file to "WifiSettings.h" and fill in your own network.
+// WifiSettings.h is gitignored on purpose so credentials never get committed.
+//
+// The board only joins 2.4 GHz networks. If the connection is not established
+// within roughly 25 seconds, the firmware reboots and retries (see wifi.hpp).
+// Credentials can also be pushed at runtime over BLE, which overrides these.
+
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";

@@ -1,0 +1,22 @@
+# Local WiFi credentials — copy WifiSettings.h.example instead
+Arduino/main/user/WifiSettings.h
+
+# Recorded sessions and training data (personal data, regenerated on every run)
+Processing/main_logger/data/RECORDINGS/
+Processing/fft_recorder_for_training/clenching.csv
+Processing/fft_recorder_for_training/non_clenching.csv
+svm_weights.txt
+
+# Build artifacts / IDE state
+.gradle/
+gradle/
+.idea/
+build/
+*.class
+__pycache__/
+*.pyc
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
