@@ -86,6 +86,7 @@ it must not be used for diagnosis.
 | `Processing/main_logger/` | Desktop logger. Draws the live spectrum and writes the session CSVs. |
 | `Processing/fft_recorder_for_training/` | Records the training set for the SVM. |
 | `data_classification_training.py` | Trains the model and prints the code to paste into `Settings.h`. |
+| `docs/` | Design notes: [architecture](docs/ARCHITECTURE.md), [signal processing](docs/SIGNAL-PROCESSING.md). |
 
 Firmware modules:
 
